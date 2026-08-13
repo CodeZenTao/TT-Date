@@ -1,0 +1,32 @@
+{
+  "description": "Anonymized TTE message-plan subset for public release (100 TT VLs).",
+  "id_scheme": "Per-table dense rank: sorted uniques → PREFIX_0000, 0001, ...; rows sorted by vl_id.",
+  "public_files": [
+    "flows_tt_subset100_anon.csv",
+    "nodes_subset100_anon.csv",
+    "edges_subset100_anon.csv",
+    "README.md",
+    "summary_stats.json"
+  ],
+  "not_included": [
+    "device names",
+    "IP addresses",
+    "organization / vendor / user fields",
+    "raw switch product identifiers",
+    "business/service display names",
+    "UDP port numbers",
+    "original VLID / device ordinals",
+    "full flow dump CSVs"
+  ],
+  "n_subset100_tt_vl": 100,
+  "subset100_n_es": 28,
+  "subset100_n_sw": 3,
+  "tt_period_ms_values": [40.0, 160.0, 320.0],
+  "tt_length_bytes_summary": {
+    "min": 28.0,
+    "median": 1024.0,
+    "max": 1024.0
+  },
+  "context_note": "Subset is stratified from a larger anonymized engineering plan; full flow tables are not published.",
+  "license_note": "Derived anonymized artifact for research reproducibility. Does not claim to be a certified aircraft dump. Raw proprietary sheet is not released."
+}
